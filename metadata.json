@@ -1,0 +1,6 @@
+{
+  "name": "NDC BAND — Profil Resmi, Jadwal & Merchandise",
+  "description": "Website profil resmi NDC BAND dengan tema modern futuristik, jadwal manggung, galeri foto, pemutar musik melayang, halaman merchandise resmi, unduhan profil PDF, dan formulir kerjasama acara atau cafe.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
