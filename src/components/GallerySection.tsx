@@ -7,6 +7,7 @@ import {
   type GalleryItem,
 } from '../data/bandData';
 import { filterGallery } from '../utils/bandLogic';
+import { getAssetUrl } from '../utils/utils';
 
 const GALLERY_CATEGORIES: GalleryCategory[] = ['Semua', 'Panggung', 'Cafe', 'Studio'];
 
@@ -190,7 +191,7 @@ export function GallerySection() {
                   <div className={`${isWide ? 'aspect-video' : 'aspect-[4/3]'} w-full overflow-hidden bg-slate-900`}>
                     {item.imageSrc && !imgBroken ? (
                       <img
-                        src={item.imageSrc}
+                        src={getAssetUrl(item.imageSrc)}
                         alt={item.title}
                         referrerPolicy="no-referrer"
                         onError={() =>

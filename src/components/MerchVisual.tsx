@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import type { MerchProduct } from '../data/bandData';
+import { getAssetUrl } from '../utils/utils';
 
 interface MerchVisualProps {
   product: Pick<MerchProduct, 'id' | 'name' | 'imageSrc' | 'svgType'>;
@@ -12,7 +13,7 @@ export function MerchVisual({ product, className = '' }: MerchVisualProps) {
   if (product.imageSrc && !imgError) {
     return (
       <img
-        src={product.imageSrc}
+        src={getAssetUrl(product.imageSrc)}
         alt={product.name}
         referrerPolicy="no-referrer"
         onError={() => setImgError(true)}

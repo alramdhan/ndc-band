@@ -1,7 +1,8 @@
 import { motion } from 'motion/react';
 import { CalendarDays, FileDown, ShoppingBag } from 'lucide-react';
 import { useState } from 'react';
-import { BAND_METRICS, HERO_BANNER_IMAGE } from '../data/bandData';
+import HERO_BANNER_IMAGE from '../assets/images/Hero_banner_j3h588j3h588j3h5_23eed46a.jpeg';
+import { BAND_METRICS } from '../data/bandData';
 import type { ActivePage } from './Navbar';
 
 interface HeroSectionProps {

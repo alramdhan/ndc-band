@@ -66,9 +66,6 @@ export interface BandTrack {
   progression: number[][];
 }
 
-export const HERO_BANNER_IMAGE =
-  '/assets/aistudio/Gemini_Generated_Image_j3h588j3h588j3h5_23eed46a.jpeg';
-
 export const BAND_METRICS = [
   { label: 'Personel Aktif', value: '6 Musisi' },
   { label: 'Panggung Sukses', value: '48+ Acara' },
@@ -238,7 +235,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     dateLabel: 'Desember 2026',
     location: 'Karya Visual Resmi',
     photographer: 'Studio NDC',
-    imageSrc: HERO_BANNER_IMAGE,
+    imageSrc: '/src/assets/images/Hero_banner_j3h588j3h588j3h5_23eed46a.jpeg',
     aspect: 'wide',
     description:
       'Karya ilustrasi resmi keenam personel NDC Band di panggung kayu berhias api unggun.',
