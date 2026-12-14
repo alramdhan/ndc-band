@@ -27,7 +27,7 @@ export function HeroSection({ onNavigatePage, onDownloadPdf }: HeroSectionProps)
               alt="Banner Resmi NDC Band bersama enam personel di panggung hutan pinus"
               referrerPolicy="no-referrer"
               onError={() => setBannerError(true)}
-              className="h-full w-full object-cover object-center md:object-[center_22%]"
+              className="h-full w-full object-cover object-center md:object-[center_46%]"
             />
           ) : (
             <div className="flex h-full w-full flex-col items-center justify-center bg-gradient-to-br from-slate-900 via-slate-800 to-amber-950/40 p-8 text-center">
