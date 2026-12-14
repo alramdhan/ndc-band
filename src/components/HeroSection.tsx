@@ -19,7 +19,7 @@ export function HeroSection({ onNavigatePage, onDownloadPdf }: HeroSectionProps)
       className="relative flex w-full flex-col justify-end overflow-hidden border-b border-white/10 bg-[#07090E] md:min-h-[620px] lg:min-h-[100svh]"
     >
       {/* Responsive Banner: uncropped 16:9 on mobile so all members are visible; fullscreen background on tablet & laptop */}
-      <div className="relative w-full pt-16 md:pt-0 md:absolute md:inset-0">
+      <div className="relative w-full md:pt-0 md:absolute md:inset-0">
         <div className="relative aspect-video w-full overflow-hidden md:aspect-auto md:h-full md:w-full">
           {!bannerError ? (
             <img
